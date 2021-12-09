@@ -6,6 +6,12 @@
 
 ##December 9, 2021 
 
+Problem:
+We are creating unit tests for given input that we create in the shell. 
+
+Output:
+We are told if the test is successful or okay, and given the amount of time it takes to do it. 
+
  
 
 Source Code: 
